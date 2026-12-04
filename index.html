@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flamengo — Trabalho Escolar</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 35px 20px;
+      background: #c8102e;
+      color: white;
+      text-align: center;
+      border-bottom: 10px solid #111;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      padding: 12px;
+      background: #111;
+      text-align: center;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 5px 12px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 0 15px;
+    }
+
+    section {
+      margin-bottom: 20px;
+      padding: 25px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px #00000015;
+    }
+
+    h2 {
+      color: #c8102e;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      background: #c8102e;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #950b22;
+    }
+
+    footer {
+      padding: 20px;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Clube de Regatas do Flamengo</h1>
+    <p>Conheça um pouco da história do Mengão!</p>
+  </header>
+
+  <nav aria-label="Menu principal">
+    <a href="#historia">História</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+
+  <main>
+    <section id="historia">
+      <h2>História do Flamengo</h2>
+      <p>
+        O Clube de Regatas do Flamengo foi fundado em
+        15 de novembro de 1895, no Rio de Janeiro.
+        Inicialmente dedicado ao remo, o clube criou
+        seu departamento de futebol em 1911.
+      </p>
+      <p>
+        Ao longo de sua trajetória, o Flamengo conquistou
+        títulos nacionais e internacionais e se tornou
+        um dos clubes mais conhecidos do Brasil.
+      </p>
+    </section>
+
+    <section id="caracteristicas">
+      <h2>Características do clube</h2>
+      <ul>
+        <li><strong>Cores:</strong> vermelho e preto.</li>
+        <li><strong>Apelido:</strong> Mengão.</li>
+        <li><strong>Mascote:</strong> urubu.</li>
+        <li><strong>Cidade:</strong> Rio de Janeiro.</li>
+      </ul>
+    </section>
+
+    <section id="quiz">
+      <h2>Teste seus conhecimentos</h2>
+      <p>Qual esporte deu origem ao Flamengo?</p>
+
+      <button onclick="responder(false)">Futebol</button>
+      <button onclick="responder(true)">Remo</button>
+
+      <p id="resultado" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    teste
+    <p>Trabalho escolar — Desenvolvido por: Seu Nome</p>
+    <p>Site educativo, sem vínculo oficial com o clube.</p>
+  </footer>
+
+  <script>
+    function responder(acertou) {
+      const resultado = document.getElementById("resultado");
+
+      resultado.textContent = acertou
+        ? "Parabéns! O Flamengo começou no remo."
+        : "Tente novamente! Dica: é um esporte praticado na água.";
+    }
+  </script>
+</body>
+</html>
