@@ -9,7 +9,7 @@ Baixe o arquivo `index.html` e abra no navegador. As imagens estão incorporadas
 ## O que o site apresenta
 
 - História e identidade do Flamengo.
-- Escudo, monograma CRF e mascote Binho.
+- Escudo, monograma CRF e imagem do urubu fornecida pelo autor.
 - Uniforme principal de 2026.
 - Quiz com três perguntas, correção e pontuação.
 - Perfil do autor: [@mglsouz](https://github.com/mglsouz).
@@ -21,8 +21,9 @@ HTML, CSS e JavaScript, sem bibliotecas externas.
 ## Fontes e créditos
 
 - [Flamengo](https://www.flamengo.com.br/).
-- [Museu Flamengo — mascotes](https://www.museuflamengo.com.br/simbolos/mascotes): imagem do Binho.
+- Imagem do urubu: fornecida pelo autor do projeto.
 - [Lançamento da camisa de 2026](https://www.flamengo.com.br/noticias/institucional/a-maior-torcida-do-mundo): fotografia de divulgação Flamengo/adidas.
 - [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clube_de_Regatas_do_Flamengo_logo.svg): SVG do escudo.
 
 Projeto educativo, sem vínculo oficial com o Clube de Regatas do Flamengo. Marcas e imagens pertencem aos respectivos titulares.
+
